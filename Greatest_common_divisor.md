@@ -1,5 +1,5 @@
 # Greatest common divisor
----
+
 ## Links
 * [Greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor) (Wikipedia)
 
