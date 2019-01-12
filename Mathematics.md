@@ -1,1 +1,1 @@
-[[Greatest common divisor|Greatest_common_divisor]]
+[[Greatest common divisor|Greatest-common-divisor]]
